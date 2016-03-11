@@ -24,3 +24,4 @@ How to deploy code onto RBP2:
 
 -Run
 
+warning APPX0107 and warning APPX0104 are working as intended. No issues - we just have to generate a certificate at some point.
