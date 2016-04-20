@@ -26,6 +26,7 @@ How to deploy code onto RBP2:
 
 warning APPX0107 and warning APPX0104 are working as intended. No issues - we just have to generate a certificate at some point.
 
+&nbsp;
 
 HOW TO RUN SLAM V3 ON A RASPBERRY PI 3 RUNNING LINUX:
 
@@ -33,14 +34,23 @@ Transfer this on folder to the RBP3: https://github.com/KevinMatthewFox/welcome-
 Go to root directory of the highest level CMakeLists.txt file
 
 File organization should look like:
+
 SLAM_V3
+
      /src
+
           -CMakeLists.txt
+
           -.cpp files
+
           -.h files
+
      -CMakeLists.txt*
+
      -README.txt
+
      <this is the level that you begin the following commands on/>
+
 *The two CMakeLists.txt files are NOT the same
 
 type the following commands:
