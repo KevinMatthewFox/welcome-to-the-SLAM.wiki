@@ -2,6 +2,7 @@ Welcome to the welcome-to-the-SLAM wiki!
 
 This github repository was opened on 21 January 2016
 
+**THIS IS OUTDATED - SEE BELOW FOR NEW INSTRUCTIONS**
 How to deploy code onto RBP2:
 
 -Open up the .sln file with visual studio 2015
@@ -28,7 +29,7 @@ warning APPX0107 and warning APPX0104 are working as intended. No issues - we ju
 
 &nbsp;
 
-HOW TO RUN SLAM V3 ON A RASPBERRY PI 3 RUNNING LINUX:
+**HOW TO RUN SLAM V3 ON A RASPBERRY PI 3 RUNNING LINUX:**
 
 Transfer this on folder to the RBP3: https://github.com/KevinMatthewFox/welcome-to-the-SLAM/tree/master/SLAM_v3
 Go to root directory of the highest level CMakeLists.txt file
@@ -54,8 +55,13 @@ SLAM_V3
 *The two CMakeLists.txt files are NOT the same
 
 type the following commands:
-mkdir build
-cd build
-cmake ..
-make
-./src/SLAM
+
+     mkdir build
+
+     cd build
+
+     cmake ..
+
+     make
+
+     ./src/SLAM
