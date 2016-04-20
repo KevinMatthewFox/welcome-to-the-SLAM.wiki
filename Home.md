@@ -3,6 +3,7 @@ Welcome to the welcome-to-the-SLAM wiki!
 This github repository was opened on 21 January 2016
 
 **THIS IS OUTDATED - SEE BELOW FOR NEW INSTRUCTIONS**
+
 How to deploy code onto RBP2:
 
 -Open up the .sln file with visual studio 2015
