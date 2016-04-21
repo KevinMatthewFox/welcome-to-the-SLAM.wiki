@@ -32,6 +32,8 @@ warning APPX0107 and warning APPX0104 are working as intended. No issues - we ju
 
 **HOW TO RUN SLAM V3 ON A RASPBERRY PI 3 RUNNING LINUX:**
 
+Check: wiringPi needs to be installed on the machine http://wiringpi.com/download-and-install/
+
 Transfer this on folder to the RBP3: https://github.com/KevinMatthewFox/welcome-to-the-SLAM/tree/master/SLAM_v3
 Go to root directory of the highest level CMakeLists.txt file
 
@@ -65,4 +67,6 @@ type the following commands:
 
      make
 
-     ./src/SLAM
+     sudo ./src/SLAM
+
+only need to do mkdir build if a build directory does not yet exist.
