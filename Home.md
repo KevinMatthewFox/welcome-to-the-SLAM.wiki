@@ -39,21 +39,21 @@ Go to root directory of the highest level CMakeLists.txt file
 
 File organization should look like:
 
-SLAM_V3
+     SLAM_V3
 
-     /src
+          /src
 
-          -CMakeLists.txt
+               -CMakeLists.txt
 
-          -.cpp files
+               -.cpp files
 
-          -.h files
+               -.h files
 
-     -CMakeLists.txt*
+          -CMakeLists.txt*
 
-     -README.txt
+          -README.txt
 
-     <this is the level that you begin the following commands on/>
+          <this is the level that you begin the following commands on/>
 
 *The two CMakeLists.txt files are NOT the same
 
