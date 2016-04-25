@@ -69,4 +69,6 @@ type the following commands:
 
      sudo ./src/SLAM
 
-only need to do mkdir build if a build directory does not yet exist.
+only need to do mkdir build if a build directory does not yet exist. You can check the which files/folders are in the current directory by typing the command
+
+     ls
